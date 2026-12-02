@@ -20,7 +20,7 @@ categories:
   ## Integrated Criminology: Social Control Theory, General Strain Theory
   ## Positivist Criminology: Biological Determinism
   ## Psychological Criminology: Psychodynamic Theories, Learning Theories, Criminal Expertise Paradigm
-  ## Sociological Criminology: Social Disorganization Theory, Anomie/Strain Theory, Social Learning Theories
+  ## Sociological Criminology: Social Disorganization Theory, Anomie/Strain Theory, Social Learning Theories, Signalling Theory
   ## Behavioral Economics: Nudge Theory
   - [classical criminology | developmental criminology | environmental criminology | sociological criminology | cultural criminology | behavioral economics]
   # Main focus

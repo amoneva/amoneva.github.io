@@ -1,5 +1,42 @@
 [
   {
+    "path": "publications/2026-11-25-genesis-market-sales-pricing-and/",
+    "title": "Genesis Market Sales: Pricing and Discounting Patterns in a Cybercriminal Marketplace",
+    "description": "Journal article",
+    "author": [
+      {
+        "name": "Hannah M. Kool",
+        "url": {}
+      },
+      {
+        "name": "Asier Moneva",
+        "url": {}
+      },
+      {
+        "name": "Elanie Rodermond",
+        "url": {}
+      },
+      {
+        "name": "E. Rutger Leukfeldt",
+        "url": {}
+      }
+    ],
+    "date": "2026-11-25",
+    "categories": [
+      "sociological criminology",
+      "criminal networks",
+      "cyber-dependent crime",
+      "malware",
+      "mixed methods"
+    ],
+    "contents": "\r\n\r\nContents\r\nAbstract\r\nLinks\r\n\r\nAbstract\r\nCybercrime-as-a-Service (CaaS) markets like Genesis Market allow potential cybercriminals to trade tools, services, and stolen data. Because prices in these markets are not set by fixed or transparent rules, they may not only reflect economic value but also serve as signals of reliability, credibility, or perceived risk. While previous research examined how individual bot characteristics influence price, less is known about how combinations of characteristics shape pricing patterns. Drawing on the Rational Choice Perspective and Signaling Theory, this study investigates whether pricing and discounting can be interpreted as potential indicators of perceived trust in the Genesis Market. Using Conjunctive Analysis of Case Configuration (CACC), we analyze how sets of bot characteristics relate to underpricing, overpricing and discounting. The results show clear pricing patterns when combinations of characteristics are considered together. Operating system, world region, and discount are linked to under- or overpricing. Underpriced bots combined low-value characteristics, whereas overpriced bots combined richer data and higher-value regions. Discount shows a less consistent pattern, mixing both lower- and higher-value characteristics. Overall, the findings highlight that pricing strategies in the Genesis Market emerge from how multiple characteristics interact, offering new insight into value and uncertainty in CaaS markets.\r\nLinks\r\nRead the paper online\r\nDownload the PDF\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+    "preview": "publications/2026-11-25-genesis-market-sales-pricing-and/preview.png",
+    "last_modified": "2026-12-02T15:57:06+01:00",
+    "input_file": {},
+    "preview_width": 898,
+    "preview_height": 516
+  },
+  {
     "path": "publications/2026-08-20-the-topology-of-cyberspace-and/",
     "title": "The topology of cyberspace and cybercrime journeys: a framework for analyzing online offender mobility",
     "description": "Journal article",

@@ -1,0 +1,67 @@
+---
+title: "Genesis Market Sales: Pricing and Discounting Patterns in a Cybercriminal Marketplace"
+description: Journal article
+base_url: https://amoneva.github.io/
+preview: preview.png
+author:
+  - name: Hannah M. Kool
+    affiliation: Vrije Universiteit Amsterdam & Netherlands Institute for the Study of Crime and Law Enforcement (NSCR) & Centre of Expertise Cyber Security at The Hague University of Applied Sciences
+    orcid_id: https://orcid.org/0009-0006-2837-4516  
+  - name: Asier Moneva
+    affiliation: Netherlands Institute for the Study of Crime and Law Enforcement (NSCR) & Centre of Expertise Cyber Security at The Hague University of Applied Sciences
+    orcid_id: https://orcid.org/0000-0002-2156-0213
+  - name: Elanie Rodermond
+    affiliation: Vrije Universiteit Amsterdam & Netherlands Institute for the Study of Crime and Law Enforcement (NSCR)
+    orcid_id: https://orcid.org/0000-0002-3688-603X
+  - name: E. Rutger Leukfeldt
+    affiliation: Netherlands Institute for the Study of Crime and Law Enforcement (NSCR) & Centre of Expertise Cyber Security at The Hague University of Applied Sciences & Institute of Security and Global Affairs and Institute of Criminal Law and Criminology at Leiden University
+    orcid_id: https://orcid.org/0000-0002-3051-0859    
+# Publication date (online first)
+date: 2026-11-25
+categories:
+  # Paradigm
+  ## Biological Criminology: Genetic Theories of Crime, Neurobiological Theories
+  ## Classical Criminology: Rational Choice Theory, Deterrence Theory
+  ## Critical Criminology: Marxist Criminology, Feminist Criminology
+  ## Cultural Criminology: Subcultural Theories, Media and Crime Theory
+  ## Developmental Criminology: Life-Course Theory
+  ## Environmental Criminology: Routine Activity Theory, Crime Pattern Theory, Situational Crime Prevention
+  ## Integrated Criminology: Social Control Theory, General Strain Theory
+  ## Positivist Criminology: Biological Determinism
+  ## Psychological Criminology: Psychodynamic Theories, Learning Theories, Criminal Expertise Paradigm
+  ## Sociological Criminology: Social Disorganization Theory, Anomie/Strain Theory, Social Learning Theories
+  ## Behavioral Economics: Nudge Theory
+  - sociological criminology
+  # Main focus
+  - criminal networks
+  # Type of crime
+  - cyber-dependent crime
+  # Main cybercrime type
+  - malware
+  # Main methodology
+  - mixed methods
+doi: https://doi.org/10.1080/01639625.2026.2766309
+citation: false
+output:
+  distill::distill_article:
+    toc: true
+    self_contained: false
+# Remove to publish
+# draft: true
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Abstract
+
+Cybercrime-as-a-Service (CaaS) markets like Genesis Market allow potential cybercriminals to trade tools, services, and stolen data. Because prices in these markets are not set by fixed or transparent rules, they may not only reflect economic value but also serve as signals of reliability, credibility, or perceived risk. While previous research examined how individual bot characteristics influence price, less is known about how combinations of characteristics shape pricing patterns. Drawing on the Rational Choice Perspective and Signaling Theory, this study investigates whether pricing and discounting can be interpreted as potential indicators of perceived trust in the Genesis Market. Using Conjunctive Analysis of Case Configuration (CACC), we analyze how sets of bot characteristics relate to underpricing, overpricing and discounting. The results show clear pricing patterns when combinations of characteristics are considered together. Operating system, world region, and discount are linked to under- or overpricing. Underpriced bots combined low-value characteristics, whereas overpriced bots combined richer data and higher-value regions. Discount shows a less consistent pattern, mixing both lower- and higher-value characteristics. Overall, the findings highlight that pricing strategies in the Genesis Market emerge from how multiple characteristics interact, offering new insight into value and uncertainty in CaaS markets.
+
+# Links
+
+-   [Read the paper online](https://doi.org/10.1080/01639625.2026.2766309)
+-   [Download the PDF](kool_2026_genesis-market-sales-pricing-and.pdf)
+<!-- -   PDF under embargo until 0000-00-00. Contact me to get a copy! -->
+<!-- -   [Access the data, R code, and supplementary materials](URL) -->
+<!-- -   [Check the pre-registration](URL) -->
